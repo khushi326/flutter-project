@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flutter - Ecosystem Powered by Open Source</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!--style-->
+    <style>
+    .hero-gradient {
+            background: linear-gradient(180deg, #b5cdcf 0%, #ffffff 100%);
+        }
+        /* style for the feature section */
+        .feature-gradient {
+            background: linear-gradient(180deg, hsl(168, 19%, 95%) 0%, #e1eff5 100%);
+        }
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+    <!-- Header / Navigation Bar Includes Logo and Dropdown -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-100">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <!-- Flutter Logo -->
+                <img src="icons8-flutter-logo-48.png" alt="Flutter Logo" class="w-6 h-6">
+                <span class="text-xl font-bold tracking-tight">Flutter</span>
+            </div>
+            
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-600">
+                <a href="#" class="hover:text-blue-600 transition-colors">Multi-Platform</a>
+                <a href="#" class="hover:text-blue-600 transition-colors">Development</a>
+
+                <!-- ECOSYSTEM DROPDOWN -->
+                <div class="relative group">
+                    <a href="#" class="text-blue-600 border-b-2 border-blue-600 pb-1 inline-flex items-center">
+                        Ecosystem
+                    </a>
+                    
+                    <!-- Dropdown Content (shows on hover) -->
+                    <div class="hidden group-hover:block absolute left-1/2 transform -translate-x-1/2 mt-3 w-48 bg-white rounded-lg shadow-xl py-2 z-50 border border-gray-100">
+                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-50 transition-colors">Community</a>
+                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-50 transition-colors">Events</a>
+                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-50 transition-colors">Culture</a>
+                        <a href="#" class="block px-4 py-2 text-gray-800 hover:bg-gray-50 transition-colors">Consultants</a>
+                    </div>
+                </div>
+                <!-- END ECOSYSTEM DROPDOWN -->
+
+                <a href="#" class="hover:text-blue-600 transition-colors">Showcase</a>
+                <a href="#" class="hover:text-blue-600 transition-colors">Docs</a>
+                <a href="#" class="hover:text-blue-600 transition-colors">Blog</a>
+            </nav>
+            
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-500 hover:text-blue-600 transition-colors hidden lg:block">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                </button>
+                <a href="#" class="px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-full shadow-md hover:bg-blue-700 transition-colors">
+                    Get started
+                </a>
+                <button class="lg:hidden text-gray-600 hover:text-blue-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Includes the Ecosystem Graphic) -->
+    <section class="hero-gradient relative overflow-hidden pt-16 pb-32">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between">
+          <div class="lg:w-1/2 mb-16 lg:mb-0 text-center lg:text-left">
+              <h1 class="text-6xl md:text-7xl font-extrabold leading-none tracking-tight">
+                  A strong <span class="block">ecosystem,</span> powered by <span class="block">open source</span>
+              </h1>
+          </div>
+  
+          <div class="lg:w-1/2 relative h-96 w-full max-w-lg mx-auto flex items-center justify-center">
+              <img 
+                  src="logo.png" 
+                  alt="Flutter Ecosystem Statistics Graphic" 
+                  class="max-w-full h-full object-contain"
+              >
+          </div>
+      </div>
+    </section>
+    
+    <!-- Description Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-3xl text-center">
+            <p class="text-2xl md:text-3xl text-gray-700 font-light leading-relaxed">
+               <b> From packages and plugins to friendly developers, find all of the resources you need to be successful with Flutter.</b>
+            </p>
+        </div>
+    </section>
+
+  
+    <section class="py-20 feature-gradient border-t border-gray-200">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+              
+              <!-- COMMUNITY COLUMN -->
+              <div class="text-center">
+                  <h2 class="text-2xl font-bold mb-3">Community</h2>
+                  <p class="text-gray-600 mb-6">
+                      Join developers around the world who are building with Flutter.
+                  </p>
+                  <div class="h-48 flex items-center justify-center">
+                      <img 
+                          src="69B4A30A-822D-471D-BBBD-B9E35B14E7E9.jpeg" 
+                          alt="Flutter Developer Community Connections" 
+                          class="w-48 h-48 object-contain"
+                      >
+                  </div>
+              </div>
+              
+              <!-- EVENTS COLUMN -->
+              <div class="text-center">
+                  <h2 class="text-2xl font-bold mb-3">Events</h2>
+                  <p class="text-gray-600 mb-6">
+                      Learn about the latest Flutter developments at our global events.
+                  </p>
+                  <div class="h-48 flex items-center justify-center">
+                      <img 
+                          src="DF29A862-7255-4F40-B94E-2FD2663CF00E.jpeg" 
+                          alt="Flutter mascot Dash on a globe" 
+                          class="w-48 h-48 object-contain"
+                      >
+                  </div>
+              </div>
+              
+              <!-- PACKAGES COLUMN -->
+              <div class="text-center">
+                  <h2 class="text-2xl font-bold mb-3">Packages</h2>
+                  <p class="text-gray-600 mb-6">
+                      Find open source packages to help you build powerful Flutter apps.
+                  </p>
+                  <div class="h-48 flex items-center justify-center">
+                      <img 
+                          src="5013B2A6-53A1-4032-ABE8-350E1BC05D99.png" 
+                          alt="Flutter package search interface" 
+                          class="w-full max-w-sm h-full object-contain">
+                  </div>
+              </div>   
+          </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-100 py-6">
+        <div class="container mx-auto px-4 text-center text-sm text-gray-500">
+            &copy; 2024 Flutter Clone. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,10 @@
+/* Custom background for the Hero section */
+.hero-gradient {
+  /* A soft blue gradient background for the hero area */
+  background: linear-gradient(180deg, hwb(207 91% 0%) 0%, #ffffff 100%);
+}
+.stat-box:hover {
+  transform: scale(1.05);
+}
+
+
